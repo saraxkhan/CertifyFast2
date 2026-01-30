@@ -1,0 +1,26 @@
+[main 88a075e] Auto commit: 2026-01-30 20:03:01
+ 21 files changed, 363 insertions(+)
+ create mode 100644 __pycache__/run.cpython-312.pyc
+ create mode 100644 app.py
+ create mode 100755 auto_push.sh
+ create mode 100644 nohup.out
+ create mode 100644 output/certificates.zip
+ create mode 100644 output/certificates/Aaira_certificate.pdf
+ create mode 100644 output/certificates/Reha_certificate.pdf
+ create mode 100644 output/certificates/Sara_Khan_certificate.pdf
+ create mode 100644 output/certificates/Shifa_certificate.pdf
+ create mode 100644 output/certificates/Zayan_certificate.pdf
+ create mode 100644 output/certificates/Zoya_certificate.pdf
+ create mode 100644 requirements.txt
+ create mode 100644 static/script.js
+ create mode 100644 templates/map.html
+ create mode 100644 templates/upload.html
+ create mode 100644 test.py
+ create mode 100644 uploads/certificate_template (1).pdf
+ create mode 100644 uploads/certificate_template.pdf
+ create mode 100644 uploads/data.csv
+ create mode 100644 uploads/participants.xlsx
+ create mode 100644 uploads/template.pdf
+To https://github.com/saraxkhan/CertifyFast
+   8d7e316..88a075e  main -> main
+Changes pushed at Fri Jan 30 20:03:07 UTC 2026
