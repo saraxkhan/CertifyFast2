@@ -1,23 +1,17 @@
 #!/bin/bash
-# Auto-commit & push everything in CertifyFast every 5 minutes
 
-# Go to your repo folder
-cd /workspaces/CertifyFast
+cd "$(dirname "$0")"
 
-while true; do
-    # Stage all changes
+# Ensure ignored files are respected
+git config advice.addIgnoredFile false
+
+# Check for real changes only
+if [[ -n $(git status --porcelain --untracked-files=no) ]]; then
+    TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S")
     git add .
-
-    # Commit with timestamp if there are changes
-    if ! git diff --cached --quiet; then
-        git commit -m "Auto commit: $(date +"%Y-%m-%d %H:%M:%S")"
-        git push origin main
-        echo "Changes pushed at $(date)"
-    fi
-
-    # Wait 5 minutes
-    sleep 300
-done
-Y
-Y
-
+    git commit -m "Auto commit: CertifyFast update @ $TIMESTAMP"
+    git push origin main
+    echo "✅ Auto-pushed at $TIMESTAMP"
+else
+    echo "ℹ️ No source changes to commit"
+fi
