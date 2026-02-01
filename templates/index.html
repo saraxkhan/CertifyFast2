@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CertifyFast</title>
+    <style>
+        body { font-family: Arial; background: #f4f6f8; padding: 40px; }
+        .card { background: white; padding: 30px; width: 400px; margin: auto; border-radius: 10px; }
+        h2 { text-align: center; }
+        input, button { width: 100%; margin: 10px 0; }
+        button { padding: 10px; background: #2563eb; color: white; border: none; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>Bulk Certificate Generator</h2>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="data" required>
+        <input type="file" name="template" required>
+        <button type="submit">Generate ZIP</button>
+    </form>
+</div>
+</body>
+</html>
