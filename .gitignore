@@ -1,0 +1,11 @@
+# Generated certificates & exports
+output/
+*.pdf
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
